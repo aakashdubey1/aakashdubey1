@@ -61,16 +61,16 @@ I enjoy building **scalable backend systems**, **POS solutions**, and **Queue Ma
 
 ## 📈 GitHub Stats
 
-![Akash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=akash-dubey&show_icons=true&theme=default)
+![Akash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aakashdubey1&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akash-dubey&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aakashdubey1&layout=compact)
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: *(Add your LinkedIn link here)*
-- 📧 Email: *(Add your professional email)*
+- 💼 LinkedIn: *(www.linkedin.com/in/akashdubey89)*
+- 📧 Email: *(akashd9451@gmail.com)*
 
 ---
 
