@@ -58,14 +58,18 @@ I enjoy building **scalable backend systems**, **POS solutions**, and **Queue Ma
   - Scalable backend services
 
 ---
-
+<!--
 ## 📈 GitHub Stats
 
 ![Akash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aakashdubey1&show_icons=true&theme=default)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aakashdubey1&layout=compact)
 
+-->
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=aakashdubey1&show_icons=true&theme=github_dark)
 
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=aakashdubey1&layout=compact&theme=github_dark)
 ---
 
 ## 📫 Connect With Me
