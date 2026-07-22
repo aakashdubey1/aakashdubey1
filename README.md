@@ -131,13 +131,13 @@ I enjoy building **scalable backend systems**, **POS solutions**, and **Queue Ma
 </p>
 
 ---
-
+<!--
 # 🏆 GitHub Trophies
 
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=aakashdubey1&theme=tokyonight&row=1&column=7"/>
 </p>
-
+-->
 
 ## 📫 Connect With Me
 
